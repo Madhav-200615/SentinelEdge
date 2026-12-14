@@ -1,0 +1,10 @@
+# AI SENTINEL — backend test/development dependencies
+# Install after the core runtime requirements, using the same constraints file:
+#   pip install -r requirements.txt -c constraints-macos-x86_64.txt
+#   pip install -r requirements-dev.txt -c constraints-macos-x86_64.txt
+
+-r requirements.txt
+pytest>=7,<10
+# Starlette 1.7's TestClient prefers httpx2; httpx alone can hang under
+# the Starlette 1.7 / FastAPI 0.143 combination.
+httpx2>=2.0,<3

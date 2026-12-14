@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-11-27T22:08:28.970Z",
+  "steps": [
+    {
+      "name": "auth_session",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/overview"
+    },
+    {
+      "name": "api_auth_me",
+      "status": 200
+    },
+    {
+      "name": "refresh_session",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/overview"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": []
+}

@@ -1,0 +1,248 @@
+{
+  "startedAt": "2026-11-27T22:09:26.849Z",
+  "steps": [
+    {
+      "name": "auth_session",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/overview"
+    },
+    {
+      "name": "api_api_auth_me",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "api_api_video_jobs",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "api_api_video_sources",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "nav_video-analysis",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/video-analysis"
+    },
+    {
+      "name": "nav_workers",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/workers"
+    },
+    {
+      "name": "nav_safety-ops",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/safety-operations"
+    },
+    {
+      "name": "nav_ai-reports",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/ai-reports"
+    },
+    {
+      "name": "nav_settings",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/app/settings"
+    },
+    {
+      "name": "settings_account",
+      "status": "PASS"
+    },
+    {
+      "name": "settings_health",
+      "status": "PASS"
+    },
+    {
+      "name": "video_jobs_visible",
+      "status": "PASS",
+      "hasJobs": true
+    },
+    {
+      "name": "video_select_completed",
+      "status": "PASS",
+      "option": "VID-FF533108F515 — completed — ai-sentinel-phase2-test.mp4"
+    },
+    {
+      "name": "video_evidence_or_annotated",
+      "status": "PASS"
+    },
+    {
+      "name": "workers_page",
+      "status": "PASS"
+    },
+    {
+      "name": "workers_track_id",
+      "status": "PASS"
+    },
+    {
+      "name": "safety_tabs",
+      "status": "FAIL"
+    },
+    {
+      "name": "safety_incidents_tab",
+      "status": "WARN"
+    },
+    {
+      "name": "ai_reports_tabs",
+      "status": "PASS"
+    },
+    {
+      "name": "responsive_desktop",
+      "status": "PASS",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "responsive_laptop",
+      "status": "PASS",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "responsive_tablet",
+      "status": "PASS",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "name": "responsive_mobile",
+      "status": "PASS",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "logout",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/login"
+    },
+    {
+      "name": "protected_after_logout",
+      "status": "PASS",
+      "url": "http://127.0.0.1:5173/login"
+    }
+  ],
+  "consoleErrors": [
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "The above error occurred in the <HazardZones> component:\n\n    at HazardZones (http://127.0.0.1:5173/src/pages/HazardZones.jsx:37:39)\n    at div\n    at SafetyOperations (http://127.0.0.1:5173/src/pages/SafetyOperations.jsx:25:25)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx:56:41)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4582:5)\n    at App\n    at VideoJobProvider (http://127.0.0.1:5173/src/state/VideoJobContext.jsx:63:36)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14:5263:5)\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://reactjs.org/link/error-boundaries to learn more about error boundaries.",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "pageErrors": [
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined",
+    "ReferenceError: owner_type is not defined"
+  ],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:8000/api/video/sources",
+      "status": 401,
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/auth/me",
+      "status": 401,
+      "method": "GET"
+    }
+  ],
+  "requestCounts": {
+    "http://127.0.0.1:5173/app/overview": 7,
+    "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap": 30,
+    "http://127.0.0.1:5173/src/main.jsx": 30,
+    "http://127.0.0.1:5173/@vite/client": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=7f651508": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=8d7d3b72": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=7f651508": 30,
+    "http://127.0.0.1:5173/@react-refresh": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=4059bc14": 30,
+    "http://127.0.0.1:5173/src/app/App.jsx": 30,
+    "http://127.0.0.1:5173/src/state/VideoJobContext.jsx": 30,
+    "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-QJTFJ6OV.js?v=065d89d4": 30,
+    "http://127.0.0.1:5173/src/styles/index.css": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-V4OQ3NZ2.js?v=065d89d4": 30,
+    "http://127.0.0.1:5173/src/pages/Landing.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/Login.jsx": 30,
+    "http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/HazardZones.jsx": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/chunk-GKJBSOWT.js?v=065d89d4": 30,
+    "http://127.0.0.1:5173/src/pages/Overview.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/VideoAnalysis.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/Workers.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/Reports.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/SafetyOperations.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/AIAssistant.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/Settings.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/Incidents.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/AIReports.jsx": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/framer-motion.js?v=9aee3e6d": 30,
+    "http://127.0.0.1:5173/src/lib/formatError.js": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/lucide-react.js?v=7fc9d792": 30,
+    "http://127.0.0.1:5173/src/styles/landing.css": 30,
+    "http://127.0.0.1:5173/src/features/landing/LandingNav.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/components/ScrollProgressBar.jsx": 30,
+    "http://127.0.0.1:5173/src/services/api.js": 30,
+    "http://127.0.0.1:5173/src/features/landing/LandingHero.jsx": 30,
+    "http://127.0.0.1:5173/src/pages/IncidentDetail.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/PlatformStrip.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/CapabilitiesSection.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/TeamSection.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/HowItWorksSection.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/ProductSection.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/MissionSection.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/ContactSection.jsx": 30,
+    "http://127.0.0.1:5173/src/components/SelectedJobNotice.jsx": 30,
+    "http://127.0.0.1:5173/src/components/ui/ScrollProgress.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/LandingFooter.jsx": 30,
+    "http://127.0.0.1:5173/src/components/ui/Reveal.jsx": 30,
+    "http://127.0.0.1:5173/src/features/video-analysis/ProcessingStatusCard.jsx": 30,
+    "http://127.0.0.1:5173/src/features/video-analysis/VideoUploadPanel.jsx": 30,
+    "http://127.0.0.1:5173/src/features/video-analysis/VideoPlayerPanel.jsx": 30,
+    "http://127.0.0.1:5173/src/features/video-analysis/VideoResultsSections.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/components/BrandMark.jsx": 30,
+    "http://127.0.0.1:5173/node_modules/.vite/deps/axios.js?v=8f15f76a": 30,
+    "http://127.0.0.1:5173/src/features/landing/data.js": 30,
+    "http://127.0.0.1:5173/src/features/landing/components/HeroTechVisual.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/components/SectionLabel.jsx": 30,
+    "http://127.0.0.1:5173/src/features/landing/components/WorkflowVisual.jsx": 30,
+    "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2": 30,
+    "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2": 30,
+    "http://127.0.0.1:8000/api/auth/me": 50,
+    "http://127.0.0.1:8000/api/health": 48,
+    "http://127.0.0.1:8000/api/video/jobs?limit=25": 22,
+    "http://127.0.0.1:8000/api/video/sources": 18,
+    "http://127.0.0.1:8000/api/video/jobs/VID-FF533108F515/result": 23,
+    "http://127.0.0.1:8000/api/video/jobs/VID-FF533108F515/annotated": 8,
+    "http://127.0.0.1:8000/api/video/jobs": 1,
+    "http://127.0.0.1:5173/app/video-analysis": 2,
+    "http://127.0.0.1:5173/app/workers": 6,
+    "http://127.0.0.1:5173/app/safety-operations": 6,
+    "http://127.0.0.1:5173/app/ai-reports": 6,
+    "http://127.0.0.1:5173/app/settings": 2,
+    "http://127.0.0.1:8000/api/rag/status": 4,
+    "http://127.0.0.1:8000/api/video/jobs/VID-FF533108F515": 1,
+    "http://127.0.0.1:8000/api/auth/logout": 1,
+    "http://127.0.0.1:5173/login": 1
+  },
+  "finishedAt": "2026-11-27T22:10:53.211Z"
+}

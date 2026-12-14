@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --obsidian: #0B0F14;
+  --primary: #111821;
+  --secondary: #17212B;
+  --elevated: #1D2935;
+  --text-primary: #F3F6FA;
+  --text-secondary: #A7B3C2;
+  --text-muted: #7F8C9B;
+  --border: #293747;
+  --cyan: #55D6E8;
+  --deep-cyan: #173C46;
+  --cyan-highlight: #A2F0F5;
+  --safe: #48D597;
+  --warning: #F2B84B;
+  --critical: #FF626E;
+  --info: #78AFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--obsidian);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.panel-border {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(29, 41, 53, 0.6) 0%, rgba(17, 24, 33, 0.8) 100%);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(85, 214, 232, 0.3);
+}

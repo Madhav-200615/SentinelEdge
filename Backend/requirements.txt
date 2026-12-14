@@ -1,0 +1,21 @@
+# AI SENTINEL — core backend runtime dependencies
+# Intel macOS (x86_64) supported install: add
+#   -c constraints-macos-x86_64.txt
+# RAG copilot dependencies are declared in 4_CODE/11_GENERATIVE_AI/requirements.txt.
+
+# Web API
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+pydantic>=2,<3
+python-multipart>=0.0.9,<1
+httpx>=0.27,<1
+
+# Vision / recorded-video workflow
+ultralytics>=8.3,<9
+opencv-python>=4.7,<4.12
+numpy>=1.26,<2
+lap>=0.5.12,<1
+
+# Reports
+pillow>=10,<12
+reportlab==5.0.1
